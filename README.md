@@ -1,8 +1,8 @@
-# Code Safe 🛡️
+# Code Sheild AI 🛡️
 
 **AI-Powered Security Vulnerability Scanner for Python Codebases**
 
-Code Safe leverages the power of Large Language Models (LLMs) to automatically discover complex, multi-step security vulnerabilities that traditional static analysis tools miss.
+Code Sheild AI leverages the power of Large Language Models (LLMs) to automatically discover complex, multi-step security vulnerabilities that traditional static analysis tools miss.
 
 ## 🚀 Quick Start
 
@@ -142,26 +142,5 @@ vulnerability_types:
 - **Rate Limits**: Be mindful of API rate limits on large projects
 - **Security**: Never commit `.env` file with API keys
 
-## 🤝 Contributing
 
-This is your personal security analysis tool. Feel free to:
-- Add new vulnerability detection patterns
-- Improve LLM prompts for better accuracy
-- Add support for additional programming languages
-- Enhance the reporting format
 
-## 👨‍💻 Author
-
-**Arhaan Girdhar**  
-- GitHub: [@17arhaan](https://github.com/17arhaan)
-- Project Repository: [Code_Safe](https://github.com/17arhaan/Code_Safe)
-
-## 📝 License
-
-This project is for personal use and security research purposes.
-
----
-
-**Happy Bug Hunting! 🐛🔍**
-
-*Built with ❤️ by [Arhaan Girdhar](https://github.com/17arhaan)*
