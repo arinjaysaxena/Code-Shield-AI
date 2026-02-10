@@ -4,9 +4,6 @@
 
 Code Safe leverages the power of Large Language Models (LLMs) to automatically discover complex, multi-step security vulnerabilities that traditional static analysis tools miss.
 
-**Author:** [Arhaan Girdhar](https://github.com/17arhaan)  
-**Repository:** [https://github.com/17arhaan/Code_Safe](https://github.com/17arhaan/Code_Safe)
-
 ## 🚀 Quick Start
 
 ### Prerequisites
